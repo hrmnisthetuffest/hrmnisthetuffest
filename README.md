@@ -1,4 +1,4 @@
-![HRMN terminal profile header](assets/terminal-header.svg)
+![HRMN terminal profile header](terminal-header.svg)
 
 ```console
 [hrmn@arch ~]$ cat /etc/identity
